@@ -1,0 +1,3 @@
+Variant,Backend,Calib_Samples,Test_Acc_%,Size_MB,CPU_p95_Latency_ms
+FP32_Baseline,qnnpack,0,90.88,1.612,0.207
+Static_INT8_Calib500,qnnpack,500,90.96,0.409,0.274

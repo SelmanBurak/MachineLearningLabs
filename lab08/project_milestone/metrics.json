@@ -1,0 +1,14 @@
+{
+  "project": "Edge-Optimized Classifier Baseline (Lab 8 Milestone)",
+  "seed": 42,
+  "split": {
+    "train": 0.85,
+    "val": 0.15,
+    "test_official": 10000
+  },
+  "val_accuracy_pct": 90.42,
+  "test_accuracy_pct": 90.03,
+  "model_size_mb": 1.616,
+  "cpu_p95_latency_ms": 0.256,
+  "checkpoint_path": "project_milestone/baseline_model.pt"
+}

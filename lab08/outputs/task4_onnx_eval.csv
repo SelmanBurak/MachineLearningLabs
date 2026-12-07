@@ -1,0 +1,2 @@
+ONNX_Path,ONNX_Size_MB,Max_Abs_Diff,Within_1e-4,ORT_CPU_p95_Latency_ms
+models/task4_model.onnx,1.61,1.91e-06,True,0.251

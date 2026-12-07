@@ -1,0 +1,9 @@
+Variant,Test_Acc_%,Size_MB,CPU_p95_Latency_ms
+teacher_fp32,90.59,6.573,0.537
+baseline,89.19,1.612,0.219
+pruned,87.34,1.612,0.215
+distilled,90.29,1.612,0.209
+dynamic_quant,89.22,0.461,0.396
+static_quant,89.23,0.409,0.274
+pruned+quant,87.4,0.409,0.275
+distilled+quant,90.27,0.409,0.284
