@@ -1,0 +1,4 @@
+Workload,Elements_N,Bytes_Moved_3x4xN,Median_Time_ms,Achieved_BW_Bytes_per_s,Achieved_GB_s,Classification
+ElemwiseAdd_1000000,1000000,12000000,0.0668,1.796e+11,179.61,Memory-bound
+ElemwiseAdd_10000000,10000000,120000000,1.7434,6.883e+10,68.83,Memory-bound
+ElemwiseAdd_33554432,33554432,402653184,5.786,6.959e+10,69.59,Memory-bound

@@ -1,0 +1,3 @@
+Runtime,p50_ms,p95_ms,p99_ms,Mean_ms,Trial_Median_Std_ms,Throughput_sps
+PyTorch_CPU_1Thread,0.2583,0.3615,0.4063,0.2735,0.0364,3655.8
+ONNXRuntime_CPU_1Thread,0.1451,0.1761,0.1827,0.1496,0.009,6683.9

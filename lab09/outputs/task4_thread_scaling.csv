@@ -1,0 +1,5 @@
+Threads,Mean_Latency_ms,p50_Latency_ms,Speedup,Ideal_Linear_Speedup
+1,0.2473,0.2444,1.0,1.0
+2,0.251,0.2549,0.985,2.0
+4,0.2515,0.246,0.983,4.0
+8,0.323,0.3236,0.765,8.0

@@ -1,0 +1,2 @@
+Seed,Warmup,Repetitions,ColdStart_1stCall_ms,p50_ms,p95_ms,p99_ms,Mean_ms,Throughput_samples_per_sec
+42,10,100,4.2098,0.2267,0.2528,0.2741,0.2271,4404.0

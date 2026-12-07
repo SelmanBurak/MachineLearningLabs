@@ -1,0 +1,3 @@
+Run_Type,Device,Energy_kWh,Carbon_kg_CO2eq
+Single_Training_Run_1Epoch,mps,5.37446941e-06,3.55750104e-06
+Single_Inference_Run_100xBatch1,cpu,3.63243951e-08,2.40440616e-08
